@@ -1,0 +1,1 @@
+Life at Venturix Amsterdam. Take a seat, relax. For 2 minutes. And know that these are the only 2 minutes of relaxation in 4 weeks. 
